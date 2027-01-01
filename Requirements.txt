@@ -1,5 +1,5 @@
-numpy>=1.26.0
-pandas>=2.1.0
-yfinance>=0.2.40
-statsmodels>=0.14.0
-matplotlib>=3.8.0
+matplotlib>=3.7
+numpy>=1.24
+pandas>=2.0
+yfinance>=0.2.36
+tzdata>=2023.3
