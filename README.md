@@ -58,4 +58,4 @@ Running the script creates a local `cache_nse_pair_matcher/` directory containin
 
 ## Disclaimer
 
-This tool is for educational and research simulation purposes only. Short legs are modeled theoretically as spread entries and do not reflect broker margin requirements, live NSE cash-delivery restrictions, or real-time order slippage.
+Short legs are modeled theoretically as spread entries and do not reflect broker margin requirements, live NSE cash-delivery restrictions, or real-time order slippage. The 1 year previous data to create the relation and a very short period of time eg. 1 trade per day makes it very difficult to make right calls most of the times. 
